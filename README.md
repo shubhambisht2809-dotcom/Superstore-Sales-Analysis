@@ -2,8 +2,6 @@
 End-to-end Superstore Sales Analysis project using Python, SQL, and Power BI to explore sales performance, profitability, customer trends, and business insights through data analysis and interactive dashboards.
 
 
-A data analysis project using Python, SQL, and Power BI to analyze sales performance, profitability, customer segments, and product trends.
-
 ### Tools & Technologies
 - Python (Pandas, NumPy, Matplotlib)
 - PostgreSQL
@@ -29,4 +27,4 @@ Sample Superstore Dataset.
 ### Author
 Shubham Bisht
 
-Aspiring Data Analyst | Python | SQL | Power BI
+
